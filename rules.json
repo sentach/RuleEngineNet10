@@ -1,0 +1,16 @@
+{
+  "reglas": [
+    {
+      "Nombre": "r1",
+      "Condición": "Edad > 18 and Edad < 65",
+      "Then": "resultado=apto",
+      "Else": "resultado=no apto"
+    },
+    {
+      "Nombre":"r2",
+      "Condición": "Empleados >= 50",
+      "Then" : "planIgualdad=true; medidasIgualdad=false",
+      "Else" : "planIgualdad=false; medidasIgualdad=true"
+    }
+  ]
+}
